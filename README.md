@@ -15,3 +15,8 @@ Python + Tkinter GUI，读取Excel名单批量发送邮箱
 ```bash
 pip install xlrd openpyxl
 python 批量发邮件2.py
+
+## ⚠️重要提醒
+1. QQ邮箱需要先登录网页邮箱，开启SMTP服务，再获取授权码
+2. 不要把带授权码的 config.json 分享出去
+3. 批量发邮件注意频率，避免被邮箱风控封号
