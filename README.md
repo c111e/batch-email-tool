@@ -3,7 +3,7 @@ Python + Tkinter GUI，读取Excel名单批量发送邮箱
 
 ## ✨功能
 - 支持 xls / xlsx 收件列表读取
-- QQ邮箱SMTP发送，自定义标题、正文
+- 邮箱SMTP发送，自定义标题、正文
 - 邮箱配置自动保存到 config.json
 
 ## 📥 使用方法
